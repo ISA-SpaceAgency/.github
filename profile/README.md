@@ -1,6 +1,8 @@
-🌌 International Space Agency (ISA)
+**🌌 International Space Agency (ISA)**
+
 Global Open-Science, Automated Astronomical Discovery & Interactive Universe Exploration
-🌍 About the International Space Agency (ISA)
+**🌍 About the International Space Agency (ISA)**
+
 Welcome to the official digital headquarters of the International Space Agency (ISA) — an independent, borderless, open-science initiative dedicated to democratizing space exploration, automated astronomical data mining, and large-scale 3D universe visualization.
 
 While traditional national space agencies operate within national budgets, regulatory frameworks, and institutional boundaries, ISA operates as a global citizen-driven scientific organization. Our mission is to bridge the gap between massive public space telescope archives and curious minds around the world—turning raw observational data into verifiable scientific candidates, community-driven classifications, and immersive 3D spatial experiences.
